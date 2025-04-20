@@ -5,6 +5,7 @@ Download the firmware zip, i.e., mayhem_v2.1.0_FIRMWARE.zip
 ![image](https://github.com/user-attachments/assets/d2b87ed9-03fe-4ceb-ae55-c687f83181e7)
 
 Extract it and find the following files,
+
 ![image](https://github.com/user-attachments/assets/96f33eda-6998-4bf2-834f-bae1379aa62e)
 
 # Install the Driver
